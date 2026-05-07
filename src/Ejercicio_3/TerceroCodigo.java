@@ -1,4 +1,4 @@
-package CodigosIniciales;
+package Ejercicio_3;
 
 import java.util.Scanner;
 
